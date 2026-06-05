@@ -1,0 +1,82 @@
+@WebApi_HostAddress = http://localhost:5122
+
+GET {{WebApi_HostAddress}}/api/students
+Accept: application/json
+
+###
+GET {{WebApi_HostAddress}}/api/students/ab915c91-76de-4bfd-94a6-55f9a88a38ee
+Accept: application/json
+
+###
+PUT {{WebApi_HostAddress}}/api/students
+Content-Type: application/json
+
+{
+  "Id": "ab915c91-76de-4bfd-94a6-55f9a88a38ee",
+  "firstName": "Grzesiek",
+  "lastName" : "Nowak",
+  "Email": "adam@wsei.edu.pl"
+}
+
+###
+POST {{WebApi_HostAddress}}/api/students
+Content-Type: application/json
+
+{
+  "AlbumId": "12345",
+  "firstName": "Małgosia",
+  "lastName" : "Żak",
+  "Email": "adam@wsei.edu.pl",
+  "EnrollmentYearFrom": 2026,
+  "ProgramCode": "CS"
+}
+
+###
+GET {{WebApi_HostAddress}}/api/degree-programs
+
+###
+GET {{WebApi_HostAddress}}/api/courses
+###
+GET {{WebApi_HostAddress}}/api/courses/29cb9860-adb1-4694-b06b-a67c7e9d58dc
+###
+POST {{WebApi_HostAddress}}/api/courses
+Content-Type: application/json
+
+{
+  "Code": "FIRM",
+  "Name": "Prowadzenie firmy",
+  "EctsCredits": "6",
+  "CompletionType": "Exam"
+}
+###
+PUT {{WebApi_HostAddress}}/api/courses
+Content-Type: application/json
+
+{
+  "id": "d7e43843-9f8c-4bb8-91a7-fd11f98605c7",
+  "code": "FIRM",
+  "name": "Prowadzenie firmy",
+  "ectsCredits": "6",
+  "completionType": "Exam",
+  "AcademicYearId": "4938e669-5b38-434e-9901-c94f5d0cfba8",
+  "degreeProgramId": null
+}
+
+###
+GET {{WebApi_HostAddress}}/api/academic-years
+
+###
+GET {{WebApi_HostAddress}}/api/grade-type
+
+###
+GET {{WebApi_HostAddress}}/api/grades/8b6ac1e6-f819-478c-ac5a-30d81ba72cb4/grades
+
+###
+POST {{WebApi_HostAddress}}/api/grades/8b6ac1e6-f819-478c-ac5a-30d81ba72cb4
+Content-Type: application/json
+
+{
+  "CourseId": "cbaf9093-7a6d-4983-b910-2a4f5e539102",
+  "GradeType": "Final",
+  "GradeValue": 30
+}

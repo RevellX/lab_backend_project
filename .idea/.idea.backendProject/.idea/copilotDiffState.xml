@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotDiffPersistence">
+    <option name="pendingDiffs">
+      <map>
+        <entry key="/Program (snapshot).cs">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="/Program (snapshot).cs" />
+              <option name="originalContent" value="using CoreApp.Entities;&#10;using CoreApp.Repositories;&#10;using CoreApp.Services;&#10;using Infrastructure.Repositories;&#10;using Infrastructure.Services;&#10;&#10;var builder = WebApplication.CreateBuilder(args);&#10;        &#10;builder.Services.AddControllers();&#10;        &#10;// Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi&#10;// builder.Services.AddOpenApi();&#10;&#10;// Register repositories&#10;builder.Services.AddSingleton&lt;IStudentRepository, MemoryStudentRepository&gt;();&#10;builder.Services.AddSingleton&lt;ILecturerRepository, MemoryLecturerRepository&gt;();&#10;builder.Services.AddSingleton&lt;IGradeRepository&gt;(sp =&gt; new MemoryGenericRepository&lt;Grade&gt;() as IGradeRepository);&#10;builder.Services.AddSingleton&lt;ICourseRepository&gt;(sp =&gt; new MemoryGenericRepository&lt;Course&gt;() as ICourseRepository);&#10;builder.Services.AddSingleton&lt;IDegreeProgramRepository&gt;(sp =&gt; new MemoryGenericRepository&lt;DegreeProgram&gt;() as IDegreeProgramRepository);&#10;&#10;// Register Unit of Work&#10;builder.Services.AddSingleton&lt;IUniversityUnitOfWork, MemoryUniversityOfWork&gt;();&#10;&#10;// Register services&#10;builder.Services.AddSingleton&lt;IStudentService, MemoryStudentService&gt;();&#10;&#10;var app = builder.Build();&#10;&#10;// Configure the HTTP request pipeline.&#10;if (app.Environment.IsDevelopment())&#10;{&#10;    // app.MapOpenApi();&#10;}&#10;        &#10;app.UseHttpsRedirection();&#10;app.UseAuthorization();&#10;app.MapControllers();          &#10;app.Run();" />
+              <option name="updatedContent" value="using CoreApp.Entities;&#10;using CoreApp.Repositories;&#10;using CoreApp.Services;&#10;using Infrastructure.Services;&#10;&#10;var builder = WebApplication.CreateBuilder(args);&#10;        &#10;builder.Services.AddControllers();&#10;        &#10;// Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi&#10;// builder.Services.AddOpenApi();&#10;&#10;// Register repositories&#10;builder.Services.AddSingleton&lt;IStudentRepository, MemoryStudentRepository&gt;();&#10;builder.Services.AddSingleton&lt;ILecturerRepository, MemoryLecturerRepository&gt;();&#10;builder.Services.AddSingleton&lt;IGradeRepository&gt;(_ =&gt; new MemoryGenericRepository&lt;Grade&gt;() as IGradeRepository);&#10;builder.Services.AddSingleton&lt;ICourseRepository&gt;(_ =&gt; new MemoryGenericRepository&lt;Course&gt;() as ICourseRepository);&#10;builder.Services.AddSingleton&lt;IDegreeProgramRepository&gt;(_ =&gt; new MemoryGenericRepository&lt;DegreeProgram&gt;() as IDegreeProgramRepository);&#10;&#10;// Register Unit of Work&#10;builder.Services.AddSingleton&lt;IUniversityUnitOfWork, MemoryUniversityUnitOfWork&gt;();&#10;&#10;// Register services&#10;builder.Services.AddSingleton&lt;IStudentService, MemoryStudentService&gt;();&#10;&#10;var app = builder.Build();&#10;&#10;// Configure the HTTP request pipeline.&#10;if (app.Environment.IsDevelopment())&#10;{&#10;    // app.MapOpenApi();&#10;}&#10;        &#10;app.UseHttpsRedirection();&#10;app.UseAuthorization();&#10;app.MapControllers();          &#10;app.Run();" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>

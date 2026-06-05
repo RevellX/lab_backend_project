@@ -1,0 +1,12 @@
+/home/patryk/Dokumenty/prototypy/backendProject/CoreApp/bin/Debug/net10.0/CoreApp.deps.json
+/home/patryk/Dokumenty/prototypy/backendProject/CoreApp/bin/Debug/net10.0/CoreApp.dll
+/home/patryk/Dokumenty/prototypy/backendProject/CoreApp/bin/Debug/net10.0/CoreApp.pdb
+/home/patryk/Dokumenty/prototypy/backendProject/CoreApp/obj/Debug/net10.0/CoreApp.csproj.AssemblyReference.cache
+/home/patryk/Dokumenty/prototypy/backendProject/CoreApp/obj/Debug/net10.0/CoreApp.GeneratedMSBuildEditorConfig.editorconfig
+/home/patryk/Dokumenty/prototypy/backendProject/CoreApp/obj/Debug/net10.0/CoreApp.AssemblyInfoInputs.cache
+/home/patryk/Dokumenty/prototypy/backendProject/CoreApp/obj/Debug/net10.0/CoreApp.AssemblyInfo.cs
+/home/patryk/Dokumenty/prototypy/backendProject/CoreApp/obj/Debug/net10.0/CoreApp.csproj.CoreCompileInputs.cache
+/home/patryk/Dokumenty/prototypy/backendProject/CoreApp/obj/Debug/net10.0/CoreApp.dll
+/home/patryk/Dokumenty/prototypy/backendProject/CoreApp/obj/Debug/net10.0/refint/CoreApp.dll
+/home/patryk/Dokumenty/prototypy/backendProject/CoreApp/obj/Debug/net10.0/CoreApp.pdb
+/home/patryk/Dokumenty/prototypy/backendProject/CoreApp/obj/Debug/net10.0/ref/CoreApp.dll
